@@ -6,7 +6,7 @@ const CONFIG = {
   apellidos: "Martínez Torres",
   fechaTexto: "Sábado 9 de enero de 2027",
   fechaEvento: "2027-01-09T11:00:00",   // fecha y hora para la cuenta regresiva
-  fechaLimite: "26 de diciembre",
+  fechaLimite: "6 de enero",
 
   frase: "Hoy recibo el sacramento del bautismo y quiero compartir este día tan especial con las personas que más quiero.",
 
